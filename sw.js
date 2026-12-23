@@ -1,7 +1,7 @@
 /* Picky Tots service worker.
    Bump CACHE_VERSION whenever index.html changes, so installed copies
    pick up the new version instead of serving the old cached page. */
-const CACHE_VERSION = 'picky-tots-v52';
+const CACHE_VERSION = 'picky-tots-v53';
 const CORE_ASSETS = [
   './',
   './index.html',
